@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brainframe | IT Service Company</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="bg-orb bg-orb--one" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb--two" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="logo" href="#home">Brainframe</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#stack">Stack</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <button class="cta" id="ctaButton">Schedule a consult</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-content">
+        <p class="eyebrow">Modern IT Service Company</p>
+        <h1>We engineer resilient digital infrastructure for teams that never slow down.</h1>
+        <p class="lead">
+          Brainframe blends strategy, cloud architecture, and automation to keep your business
+          online, optimized, and ready for the next leap.
+        </p>
+        <div class="hero-actions">
+          <button class="primary" id="scrollServices">Explore services</button>
+          <button class="ghost">Download capabilities</button>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <span class="metric-value" data-count="120">0</span>
+            <span class="metric-label">Enterprise systems stabilized</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value" data-count="98">0</span>
+            <span class="metric-label">Percent uptime sustained</span>
+          </div>
+          <div class="metric">
+            <span class="metric-value" data-count="36">0</span>
+            <span class="metric-label">Hour response guarantee</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="pulse"></div>
+        <div class="card-header">
+          <h3>Realtime Operations Pulse</h3>
+          <span class="status">Live</span>
+        </div>
+        <div class="card-body">
+          <div class="data-row">
+            <span>Latency health</span>
+            <span class="chip">Optimal</span>
+          </div>
+          <div class="data-row">
+            <span>Security posture</span>
+            <span class="chip">Hardened</span>
+          </div>
+          <div class="data-row">
+            <span>Automation coverage</span>
+            <span class="chip">92%</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <p>Brainframe orchestration keeps every node verified and in sync.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Modular services built to scale with you</h2>
+          <p>Mix, match, and evolve. Our frameworks adapt to your internal teams and existing stack.</p>
+        </div>
+        <div class="grid services-grid">
+          <article class="card reveal">
+            <h3>Cloud Infrastructure</h3>
+            <p>Design, migrate, and manage cloud environments with zero-downtime cutovers.</p>
+            <a href="#">Learn more →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Managed IT Ops</h3>
+            <p>24/7 monitoring, patching, and proactive incident response with transparent reporting.</p>
+            <a href="#">Learn more →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Security & Compliance</h3>
+            <p>Risk assessments, SOC playbooks, and security automation that scales with new threats.</p>
+            <a href="#">Learn more →</a>
+          </article>
+          <article class="card reveal">
+            <h3>Digital Workplace</h3>
+            <p>Modern device management, collaboration, and support tailored to hybrid teams.</p>
+            <a href="#">Learn more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="solutions">
+      <div class="container split">
+        <div>
+          <h2>Strategy-led solutions for critical systems</h2>
+          <p>
+            From modernization to cost optimization, Brainframe builds roadmaps that keep
+            every stakeholder aligned.
+          </p>
+          <ul class="timeline">
+            <li>
+              <span>01</span>
+              <div>
+                <h4>Discovery & blueprinting</h4>
+                <p>Audit current infrastructure and create layered modernization plans.</p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h4>Migration & automation</h4>
+                <p>Automate deployments, CI/CD, and performance baselines across teams.</p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h4>Optimization & support</h4>
+                <p>Continuous tuning with embedded Brainframe consultants.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="solution-panel reveal">
+          <div class="panel-card">
+            <h3>Impact highlights</h3>
+            <div class="panel-metric">
+              <span>40%</span>
+              <p>Avg. reduction in infra cost</p>
+            </div>
+            <div class="panel-metric">
+              <span>3x</span>
+              <p>Faster deployment velocity</p>
+            </div>
+            <div class="panel-metric">
+              <span>24/7</span>
+              <p>Coverage with dedicated pods</p>
+            </div>
+            <button class="primary">Request a roadmap</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <div class="section-header">
+          <h2>Technology crafted for modern enterprise</h2>
+          <p>We integrate with the ecosystems your teams already rely on.</p>
+        </div>
+        <div class="stack-grid">
+          <div class="stack-item">AWS</div>
+          <div class="stack-item">Azure</div>
+          <div class="stack-item">GCP</div>
+          <div class="stack-item">Kubernetes</div>
+          <div class="stack-item">Terraform</div>
+          <div class="stack-item">ServiceNow</div>
+          <div class="stack-item">Okta</div>
+          <div class="stack-item">Splunk</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Ready to reframe your IT strategy?</h2>
+          <p>
+            Tell us about your goals and we will map the right delivery pod for your organization.
+          </p>
+          <div class="contact-info">
+            <div>
+              <h4>Email</h4>
+              <p>hello@brainframe.io</p>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p>+1 (312) 555-0112</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Jane Carter" />
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input type="text" id="company" placeholder="Brainframe" />
+          </div>
+          <div class="field">
+            <label for="email">Work Email</label>
+            <input type="email" id="email" placeholder="jane@company.com" />
+          </div>
+          <div class="field">
+            <label for="message">Project goals</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your infrastructure plans."></textarea>
+          </div>
+          <button class="primary" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Brainframe</h3>
+        <p>IT services for resilient, modern enterprises.</p>
+      </div>
+      <div>
+        <p>Chicago · Austin · Remote</p>
+        <small>© 2024 Brainframe. All rights reserved.</small>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
